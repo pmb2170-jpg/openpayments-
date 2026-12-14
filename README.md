@@ -10,7 +10,7 @@ Open Payments is the federal database of payments from drug and medical device c
 
 This package handles those steps for you.
 
-- **Documentation:** <https://openpayments-pmb2170.readthedocs.io>
+- **Documentation:** <https://open-payments.readthedocs.io>
 - **Package on TestPyPI:** <https://test.pypi.org/project/openpayments-pmb2170/>
 
 ## Installation
